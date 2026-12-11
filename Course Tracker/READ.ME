@@ -1,0 +1,26 @@
+# CourseTrack
+
+A student portal to track courses, assignments and GPA, with real accounts.
+
+## Features
+- Sign in, create account, forgot password and reset by email
+- Continue with Google
+- Email verification for new accounts
+- Dashboard, courses, assignments and a GPA calculator (5.0 scale)
+- Each user's data is saved to their account, so it follows them across devices
+
+## Set up Firebase (free)
+1. Go to console.firebase.google.com and create a project.
+2. Project settings > Your apps > add a Web app. Copy the config into `firebase-config.js`.
+3. Build > Authentication > Get started. Enable **Email/Password** and **Google**.
+4. Authentication > Settings > Authorized domains: add your site domain (for GitHub Pages, `yourusername.github.io`).
+5. Build > Firestore Database > Create database. Then open Rules and paste in `firestore.rules`.
+6. Optional: Authentication > Templates to edit the password reset and verification emails.
+
+## Run it
+The site uses ES modules, so it must be served over http, not opened as a file.
+- Locally: VS Code "Live Server", or run `python -m http.server` in this folder and open http://localhost:8000
+- Live: push to GitHub and turn on GitHub Pages (Settings > Pages).
+
+## Notes
+The Firebase config values are safe to publish. Your data is protected by the Firestore rules.
